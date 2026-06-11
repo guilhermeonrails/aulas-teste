@@ -3,33 +3,13 @@ VERSION:2.0
 PRODID:-//Gerador Agenda//PT-BR//
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Skills and Go
+X-WR-CALNAME:Aula Skills and Go
 BEGIN:VEVENT
-UID:agenda-20260616-0@gerador
-DTSTAMP:20260611T135143Z
-DTSTART:20260616T220000Z
-DTEND:20260617T010000Z
-SUMMARY:Skills and Go
-DESCRIPTION:Olá! Seja muito bem-vindo(a) à aula. É uma alegria ter você com a gente nesta jornada. Todas as nossas aulas acontecerão pelo Microsoft Teams e\, para participar\, basta clicar no link no horário da aula. Até logo!\n\nClique neste link e entre na aula: https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu
-X-ALT-DESC;FMTTYPE=text/html:Olá! Seja muito bem-vindo(a) à aula. É uma alegria ter você com a gente nesta jornada. Todas as nossas aulas acontecerão pelo Microsoft Teams e\, para participar\, basta clicar no link no horário da aula. Até logo!<br><br><b><a href="https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu">Clique neste link e entre na aula</a></b>
-LOCATION:Microsoft Teams — https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu
-END:VEVENT
-BEGIN:VEVENT
-UID:agenda-20260617-1@gerador
-DTSTAMP:20260611T135143Z
-DTSTART:20260617T220000Z
-DTEND:20260618T010000Z
-SUMMARY:Skills and Go
-DESCRIPTION:Olá! Seja muito bem-vindo(a) à aula. É uma alegria ter você com a gente nesta jornada. Todas as nossas aulas acontecerão pelo Microsoft Teams e\, para participar\, basta clicar no link no horário da aula. Até logo!\n\nClique neste link e entre na aula: https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu
-X-ALT-DESC;FMTTYPE=text/html:Olá! Seja muito bem-vindo(a) à aula. É uma alegria ter você com a gente nesta jornada. Todas as nossas aulas acontecerão pelo Microsoft Teams e\, para participar\, basta clicar no link no horário da aula. Até logo!<br><br><b><a href="https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu">Clique neste link e entre na aula</a></b>
-LOCATION:Microsoft Teams — https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu
-END:VEVENT
-BEGIN:VEVENT
-UID:agenda-20260618-2@gerador
-DTSTAMP:20260611T135143Z
-DTSTART:20260618T220000Z
-DTEND:20260619T010000Z
-SUMMARY:Skills and Go
+UID:agenda-20260612-0@gerador
+DTSTAMP:20260611T140526Z
+DTSTART:20260612T220000Z
+DTEND:20260613T010000Z
+SUMMARY:Aula Skills and Go
 DESCRIPTION:Olá! Seja muito bem-vindo(a) à aula. É uma alegria ter você com a gente nesta jornada. Todas as nossas aulas acontecerão pelo Microsoft Teams e\, para participar\, basta clicar no link no horário da aula. Até logo!\n\nClique neste link e entre na aula: https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu
 X-ALT-DESC;FMTTYPE=text/html:Olá! Seja muito bem-vindo(a) à aula. É uma alegria ter você com a gente nesta jornada. Todas as nossas aulas acontecerão pelo Microsoft Teams e\, para participar\, basta clicar no link no horário da aula. Até logo!<br><br><b><a href="https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu">Clique neste link e entre na aula</a></b>
 LOCATION:Microsoft Teams — https://teams.microsoft.com/meet/225958527811437?p=Jaqjscdr4TQ8A2gCHu
